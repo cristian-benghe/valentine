@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ro">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>💕 Alexia, Be My Valentine? 💕</title>
+    <title>💕 Alexia, vrei să fii Valentine-ul meu? 💕</title>
     <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
     <style>
         * {
@@ -142,7 +142,6 @@
         }
 
         .photo-placeholder {
-            aspect-ratio: 1;
             background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
             border-radius: 20px;
             display: flex;
@@ -152,7 +151,9 @@
             border: 4px dashed #d63384;
             transition: all 0.3s ease;
             cursor: pointer;
+            padding: 10px;
         }
+
 
         .photo-placeholder:hover {
             transform: scale(1.05);
@@ -167,6 +168,22 @@
             color: #d63384;
             font-weight: 600;
             margin-top: 10px;
+        }
+
+        .photo-placeholder img {
+            max-width: 100%;
+            height: auto;
+            object-fit: contain;
+            border-radius: 16px;
+            border: 3px solid rgba(255,255,255,0.8);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            display: block;
+        }
+
+        .photo-placeholder.full-photo img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
         }
 
         /* The Big Question */
@@ -402,111 +419,145 @@
 
     <div class="container">
         <!-- Main Title -->
-        <h1 class="title">💖 Hey Alexia! 💖</h1>
-        <p class="subtitle">I have something very important to ask you...</p>
+        <h1 class="title">💖 Hei, Alexia! 💖</h1>
+        <p class="subtitle">Am ceva foarte important să te întreb...</p>
 
         <!-- Cute GIFs -->
         <div class="gif-section">
             <div class="gif-container">
-                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHJqNnRrOHBhM2RhOWRyM2NyMnRqdnY5aWFiYjRkbHB4dDVxbG1lYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MeJgB3yMMwIaHmKD4z/giphy.gif" alt="Cute love gif">
+                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHJqNnRrOHBhM2RhOWRyM2NyMnRqdnY5aWFiYjRkbHB4dDVxbG1lYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MeJgB3yMMwIaHmKD4z/giphy.gif" alt="GIF drăguț de iubire">
             </div>
             <div class="gif-container">
-                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2RqNXZhNXRiYmJqYW1yOXNrbW9meWQyZDNpMmVhNnZ5YXZlYnpoNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l0HlOvJ7yaacpuSas/giphy.gif" alt="Hearts gif">
+                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM2RqNXZhNXRiYmJqYW1yOXNrbW9meWQyZDNpMmVhNnZ5YXZlYnpoNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l0HlOvJ7yaacpuSas/giphy.gif" alt="GIF cu inimioare">
             </div>
             <div class="gif-container">
-                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmJhMm5mdjRiZXhwNXgybW5hYnhkMmg3dHluMXRxbHdzc29vcGNtbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l46CyJmS9KUbokzsI/giphy.gif" alt="Romantic gif">
+                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcmJhMm5mdjRiZXhwNXgybW5hYnhkMmg3dHluMXRxbHdzc29vcGNtbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l46CyJmS9KUbokzsI/giphy.gif" alt="GIF romantic">
             </div>
         </div>
 
         <!-- Love Letter -->
         <div class="letter-section">
             <div class="letter-content">
-                My Dearest Alexia,<br><br>
-                Every moment with you feels like a beautiful dream I never want to wake up from. 
-                Your smile lights up my darkest days, and your laugh is my favorite sound in the world. 
-                You make my heart skip a beat every single time I see you. 💕<br><br>
-                Will you make me the happiest person alive?<br><br>
-                Forever yours ❤️
+                Draga mea Alexia,<br><br>
+                Ți-am dat puțin spoiler, dar mi s-a părut foarte drăguț și îmi doream să-ți fac și eu asta.<br><br>
+                Nu o să o dau în vrăjeli ce nu își au locul, doar vreau să-ți spun că alaturi de tine sunt cel mai fericit
+                și vreau să încerc sa fac lucrurile bine acum.
+                Te las cu ceva mai jos, sunt puțin ruginit la scris, a trecut ceva timp... <br><br>
+
+                Cristi :)
+            </div>
+        </div>
+
+        <!-- Big photo right after the letter -->
+        <div class="photo-section">
+            <div class="photo-gallery">
+                <div class="photo-placeholder">
+                    <img src="8.jpeg" alt="Noi doi după scrisorică">
+                </div>
             </div>
         </div>
 
         <!-- Photo Gallery -->
         <div class="photo-section">
-            <h2 class="photo-title">📸 Our Beautiful Moments 📸</h2>
+            <h2 class="photo-title">📸 Uite ce fericiți suntem împreună!! 📸</h2>
             <div class="photo-gallery">
                 <div class="photo-placeholder">
-                    <span>💑</span>
-                    <p>Add Photo 1</p>
+                    <img src="1.jpeg" alt="Noi doi - poza 1">
+
                 </div>
                 <div class="photo-placeholder">
-                    <span>💕</span>
-                    <p>Add Photo 2</p>
+                    <img src="2.jpeg" alt="Noi doi - poza 2">
+
                 </div>
                 <div class="photo-placeholder">
-                    <span>💝</span>
-                    <p>Add Photo 3</p>
+                    <img src="3.jpeg" alt="Noi doi - poza 3">
+
                 </div>
                 <div class="photo-placeholder">
-                    <span>💖</span>
-                    <p>Add Photo 4</p>
+                    <img src="4.jpeg" alt="Noi doi - poza 4">
+
                 </div>
             </div>
-            <p style="text-align: center; margin-top: 20px; color: #888; font-size: 0.9rem;">
-                (Replace these placeholders with your favorite photos together!)
-            </p>
         </div>
 
         <!-- Love Messages -->
         <div class="love-message">
-            <p>🌹 You're the reason I believe in love at first sight 🌹</p>
+            <p>🌹 Știu că nu mă crezi mereu, dar... 🌹</p>
         </div>
 
         <div class="love-message">
-            <p>✨ With you, every day feels like Valentine's Day ✨</p>
+            <p>✨ Ești cea mai tare frate! ✨</p>
         </div>
 
         <!-- More GIFs -->
         <div class="gif-section">
             <div class="gif-container">
-                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNnBqMXJiNmVqc2ZhdnIwcXh4ZjZwNW9seXhheGJhZTMzODI5N3VjNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/cMso9wDwqSy3e/giphy.gif" alt="Bear hugging">
+                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNnBqMXJiNmVqc2ZhdnIwcXh4ZjZwNW9seXhheGJhZTMzODI5N3VjNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/cMso9wDwqSy3e/giphy.gif" alt="Ursuleț care îmbrățișează">
             </div>
             <div class="gif-container">
-                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmgwbXNzMXRydWp4NnBqMGRyb3R5cWF1ZXNxd3R4eTl3NjNhcmppaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3oEdv4hwWTzBhWvaU0/giphy.gif" alt="Love gif">
+                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmgwbXNzMXRydWp4NnBqMGRyb3R5cWF1ZXNxd3R4eTl3NjNhcmppaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3oEdv4hwWTzBhWvaU0/giphy.gif" alt="GIF de iubire">
+            </div>
+        </div>
+
+
+        <!-- Extra fun photos before the final message -->
+        
+
+        <div class="photo-section">
+            <div class="photo-gallery">
+                <div class="photo-placeholder">
+                    <img src="7.jpeg" alt="Motociclist și pictor">
+                    <p>M-am făcut motociclist, tu m-ai făcut pictor (începător) :)</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="photo-section">
+            <div class="photo-gallery">
+                <div class="photo-placeholder">
+                    <img src="5.jpeg" alt="Gluma cu arhiva">
+                    <p>Dacă merge bine poate dezarhivez și eu asta odată...</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="photo-section">
+            <div class="photo-gallery">
+                <div class="photo-placeholder">
+                    <img src="6.jpeg" alt="Noi 3">
+                    <p>Sau dacă încă nu ești sigură putem să o luăm și pe Amalia și ne distrăm toți 3</p>
+                </div>
             </div>
         </div>
 
         <!-- THE BIG QUESTION -->
         <div class="question-section">
-            <h2 class="big-question">Will You Be My Valentine? 💝</h2>
+            <h2 class="big-question">Vrei să fii Valentine-ul meu? 💝</h2>
             <div class="buttons-container" id="buttonsContainer">
-                <button class="btn-yes" id="btnYes" onclick="sayYes()">YES! 💖</button>
-                <button class="btn-no" id="btnNo" onmouseover="runAway()" onclick="clickNo()">No...</button>
+                <button class="btn-yes" id="btnYes" onclick="sayYes()">DAAA! 💖</button>
+                <button class="btn-no" id="btnNo" onmouseover="runAway()" onclick="clickNo()">Nu...</button>
             </div>
         </div>
 
-        <!-- Final GIF row -->
-        <div class="gif-section">
-            <div class="gif-container">
-                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHJyd2dpMXE2ZWU1cnB3djBjZzY2YWt2d3BqaWZnOXo1cHl3amxoMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xUPGcC0R9QjyxkPnS8/giphy.gif" alt="Please gif">
-            </div>
-        </div>
+
+        
     </div>
 
     <!-- Think Again Popup -->
     <div class="think-again" id="thinkAgain">
-        <p id="thinkAgainText">Think again! 🥺💔</p>
+        <p id="thinkAgainText">Mai gândește-te! 🥺💔</p>
     </div>
 
     <!-- Celebration Screen -->
     <div class="celebration" id="celebration">
-        <h1>YAY! 🎉💕</h1>
-        <p>I knew you'd say yes! I love you, Alexia! 💖</p>
-        <img class="celebration-gif" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHRxNTl3ZnJqOW9lYXhpMmp3d3lzZHdkdTkxajd0YjFwcDB6ejdveiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26BRv0ThflsHCqDrG/giphy.gif" alt="Celebration" width="400">
+        <h1>YAAAAY! 🎉💕</h1>
+        <p>Știam eu că o să spui da! Te ... știi tu, Alexia! 💖</p>
+        <img class="celebration-gif" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHRxNTl3ZnJqOW9lYXhpMmp3d3lzZHdkdTkxajd0YjFwcDB6ejdveiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26BRv0ThflsHCqDrG/giphy.gif" alt="Sărbătoare" width="400">
     </div>
 
     <!-- No Counter -->
     <div class="no-counter" id="noCounter" style="display: none;">
-        No attempts: <span id="noCount">0</span> 😢
+        Încercări cu „Nu”: <span id="noCount">0</span> 😢
     </div>
 
     <script>
@@ -527,16 +578,16 @@
         // No button logic
         let noCount = 0;
         const noMessages = [
-            "Think again! 🥺💔",
-            "Are you sure?! 😭",
-            "Please reconsider! 💕",
-            "But I love you! 😢",
-            "You're breaking my heart! 💔",
-            "One more chance? 🙏",
-            "I'll be the best valentine ever! 🌹",
-            "Pretty please? 🥺",
-            "My heart needs you! ❤️",
-            "Don't do this to me! 😭💕"
+            "Mai gândește-te! 🥺💔",
+            "Ești sigură?! 😭",
+            "Te rog, răzgândește-te! 💕",
+            "Dar te iubesc! 😢",
+            "Îmi frângi inima! 💔",
+            "Încă o șansă? 🙏",
+            "O să fiu cel mai bun Valentine! 🌹",
+            "Te rooog frumos? 🥺",
+            "Inima mea are nevoie de tine! ❤️",
+            "Nu-mi face asta! 😭💕"
         ];
 
         const btnNo = document.getElementById('btnNo');
